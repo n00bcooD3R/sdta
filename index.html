@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Senso Tech Design and Automation | STDA Premium</title>
+    
+    <!-- Meta Descriptions and SEO -->
+    <meta name="description" content="Senso Tech Design and Automation (STDA) provides premium, state-of-the-art Industrial Automation solutions, PLC/VFD Control Panels, Electrical Design, and On-Site Commissioning.">
+    <meta name="keywords" content="STDA, Industrial Automation, Control Panels, PLC Programming, SCADA, HMI, MCC Panels, Bangalore, Special Purpose Machines, Commissioning">
+    <meta name="author" content="STDA Team">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Glow Effects -->
+    <div class="glow-bg">
+        <div class="glow-sphere sphere-1"></div>
+        <div class="glow-sphere sphere-2"></div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toastContainer">
+        <div class="toast-card glass-card">
+            <div class="toast-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            </div>
+            <div class="toast-message">
+                <h4>Message Sent!</h4>
+                <p>Thank you for reaching out. We will get back to you shortly.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="main-header glass-navbar">
+        <div class="container navbar-container">
+            <a href="#home" class="logo-container" id="logoLink">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                        <polyline points="2 17 12 22 22 17"></polyline>
+                        <polyline points="2 12 12 17 22 12"></polyline>
+                    </svg>
+                </span>
+                <span class="logo-text">STDA <span class="accent-text">AUTOMATION</span></span>
+            </a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li class="nav-cta-item"><a href="#contact" class="btn btn-primary btn-sm btn-glow">Get a Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge glass-card">
+                        <span class="badge-dot"></span>
+                        Next-Gen Automation Systems
+                    </span>
+                    <h1 class="hero-title">Pioneering the Future of <span class="text-glow">Industrial Solutions</span></h1>
+                    <p class="hero-desc">We engineer custom control panels, automated machinery, PLC programming, and commissioning support for leading process and energy plants worldwide.</p>
+                    <div class="hero-actions">
+                        <a href="#services" class="btn btn-primary btn-glow">Explore Services</a>
+                        <a href="#projects" class="btn btn-secondary glass-btn">View Projects</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-frame glass-card">
+                        <img src="images/hero_automation_bg.png" alt="High-Tech Automation Control Room" class="hero-img">
+                        <div class="visual-accent"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Stats Counter Row -->
+            <div class="container stats-container">
+                <div class="stats-grid glass-card">
+                    <div class="stat-item">
+                        <span class="stat-num" data-val="15">15+</span>
+                        <span class="stat-label">Years of Innovation</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-val="120">120+</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-val="98">98%</span>
+                        <span class="stat-label">Client Satisfaction</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-val="7">7</span>
+                        <span class="stat-label">Industries Served</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Who We Are</span>
+                    <h2 class="section-title">Engineering Reliable Core Control Systems</h2>
+                    <p class="section-desc">STDA is incorporated with the vision of becoming a leading provider of Instrumentation and Control solutions. We specialize in designing and implementing systems that streamline industrial operations.</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-info glass-card">
+                        <h3>Our Philosophy & Policy</h3>
+                        <p>We are dedicated to forming long-term partnerships with our clients. By providing a comprehensive range of Engineering, Project Implementation, and System Integration Services as per the best quality standards, we ensure prompt and consistent support.</p>
+                        
+                        <div class="assets-list">
+                            <h4>Key Strengths</h4>
+                            <ul>
+                                <li>
+                                    <span class="icon-bullet">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    </span>
+                                    Team of qualified and expert Control Engineers
+                                </li>
+                                <li>
+                                    <span class="icon-bullet">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    </span>
+                                    Skilled, highly-trained, and experienced technicians
+                                </li>
+                                <li>
+                                    <span class="icon-bullet">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    </span>
+                                    Robust business relations with reputed instrument manufacturers
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="about-tabs-container glass-card">
+                        <!-- Tab Headers -->
+                        <div class="tab-headers">
+                            <button class="tab-btn active" data-tab="quality">Quality Policy</button>
+                            <button class="tab-btn" data-tab="methodology">Methodology</button>
+                            <button class="tab-btn" data-tab="process">Quality Process</button>
+                        </div>
+                        
+                        <!-- Tab Contents -->
+                        <div class="tab-panes">
+                            <!-- Pane 1 -->
+                            <div class="tab-pane active" id="quality">
+                                <h3>Continuous Quality Standards</h3>
+                                <p>Quality is our ultimate commitment. We operate with strict adherence to three main quality principles:</p>
+                                <ol class="styled-list">
+                                    <li><strong>Customer Satisfaction:</strong> This is the prime measure of our success. We continuously adapt to client feedback.</li>
+                                    <li><strong>Cost-Effective Excellence:</strong> High quality products delivered strictly on schedule.</li>
+                                    <li><strong>Global Standards:</strong> Products that remain internationally competent in both pricing and technology.</li>
+                                </ol>
+                            </div>
+                            <!-- Pane 2 -->
+                            <div class="tab-pane" id="methodology">
+                                <h3>Strategic Project Methodology</h3>
+                                <p>We implement a risk-managed, step-by-step approach to assure complete project success:</p>
+                                <ol class="styled-list">
+                                    <li><strong>Solution-Oriented Architecture:</strong> We design systems that handle current loads while easily scaling for future upgrades.</li>
+                                    <li><strong>Proactive Risk Management:</strong> Critical technical and operational risks are identified early in the design cycle.</li>
+                                    <li><strong>Controlled Modifications:</strong> Changes are integrated dynamically without disrupting active workflows.</li>
+                                </ol>
+                            </div>
+                            <!-- Pane 3 -->
+                            <div class="tab-pane" id="process">
+                                <h3>Integrated Quality Process</h3>
+                                <p>Our operations have testing and QA seamlessly woven into every single step:</p>
+                                <ol class="styled-list">
+                                    <li><strong>Early Tester Involvement:</strong> QA engineers analyze designs from day one to write thorough verification plans.</li>
+                                    <li><strong>Advanced Telemetry & Inspection:</strong> Product defects and panel calibration are tracked using high-precision diagnostics.</li>
+                                    <li><strong>Rigorous Documentation:</strong> Standardized, structured design logs and manuals are created for every panel.</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Our Capabilities</span>
+                    <h2 class="section-title">Comprehensive Automation Services</h2>
+                    <p class="section-desc">From initial concept and panel manufacturing to deployment and maintenance, we offer end-to-end automation expertise.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                        </div>
+                        <h3>Conceptualization</h3>
+                        <p>We work with you to plan and define automation requirements, assessing feasibility, process workflow, and system architecture.</p>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <h3>Electrical Design</h3>
+                        <p>Detailed schematics, terminal layouts, panel diagrams, and safety networks designed using CAD standards.</p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                        </div>
+                        <h3>Control Panel Manufacturing</h3>
+                        <p>Crafting robust, custom PLC / VFD panels, Relay Logic boards, CNC machine controls, and Motor Control Centres (MCC).</p>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </div>
+                        <h3>Software Development</h3>
+                        <p>Writing reliable code for PLCs (Siemens, Allen-Bradley, Mitsubishi) and design of SCADA and HMI user screens.</p>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                        </div>
+                        <h3>On-Site Commissioning</h3>
+                        <p>Professional deployment, hardware-loop testing, site erection, loop tuning, and safety verification at your facility.</p>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                        </div>
+                        <h3>Embedded & IoT Systems</h3>
+                        <p>Specialized hardware design, microcontroller firmware development, and IoT sensors integration for industry 4.0.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Projects Showcase -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Case Studies</span>
+                    <h2 class="section-title">Engineered Special Purpose Machinery</h2>
+                    <p class="section-desc">Explore technical breakdowns of custom mechanical and automation projects we have successfully deployed.</p>
+                </div>
+
+                <!-- Project Filters -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="machines">Special Purpose Machines</button>
+                    <button class="filter-btn" data-filter="panels">Automation Panels</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card" data-category="machines">
+                        <div class="project-visual">
+                            <img src="images/press_machine_mockup.png" alt="Bearing Press and Leak Testing Machine" class="project-img">
+                            <div class="project-badge">Testing Machine</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Bearing Press & Leak Testing Machine</h3>
+                            <p class="project-brief">Complete industrial SPM with dual capability of force-press fitting and high-precision pressure leak testing.</p>
+                            
+                            <ul class="project-features">
+                                <li>Powder-coated MS square structural tube</li>
+                                <li>Part presence sensors for component detection</li>
+                                <li>Rejection Bin with Poke-Yoke lock verification</li>
+                                <li>Safety light curtains and 5/3 safety valves</li>
+                                <li>Integrated HMI cycle counter & dual pushbuttons</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card" data-category="machines">
+                        <div class="project-visual">
+                            <img src="images/services_panel_icon.png" alt="Gear and Cone Press Machine" class="project-img">
+                            <div class="project-badge">Hydraulic SPM</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Gear and Cone Press Fitting System</h3>
+                            <p class="project-brief">High-capacity hydraulic press system using multiple cylinders for precise seating of heavy gear cones.</p>
+                            
+                            <ul class="project-features">
+                                <li>Rigid C-frame mechanical steel design</li>
+                                <li>5 Yuken hydraulic cylinders for balanced pressing</li>
+                                <li>Hardened press fixtures with part-presence check</li>
+                                <li>Safety curtains & dual hand safety buttons</li>
+                                <li>Child parts rack sensor check</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card" data-category="panels">
+                        <div class="project-visual">
+                            <div class="panel-placeholder">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="9" y1="3" x2="9" y2="21"></line>
+                                    <circle cx="15" cy="8" r="1.5"></circle>
+                                    <circle cx="15" cy="14" r="1.5"></circle>
+                                </svg>
+                            </div>
+                            <div class="project-badge">Electrical Control</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Custom VFD & PLC Starter Panels</h3>
+                            <p class="project-brief">We design and assemble tailor-made control cabinets with integrated thermal management and safety compliance.</p>
+                            
+                            <ul class="project-features">
+                                <li>PLC based panels for machine synchronization</li>
+                                <li>Relay & Contactor logic integration</li>
+                                <li>Conveyor belt & roller system panels</li>
+                                <li>Packing controls (Capsules, Tablets, Biscuits)</li>
+                                <li>Variable Frequency Drives (VFD) integration</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Discuss Your Automation Needs</h2>
+                    <p class="section-desc">Submit your project details or contact our Bangalore office to schedule a consultant call.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left: Contact info -->
+                    <div class="contact-info-container glass-card">
+                        <h3>Contact Information</h3>
+                        <p class="info-intro">Reach out through our direct communication channels or visit our engineering center in Bangalore.</p>
+                        
+                        <div class="contact-details-list">
+                            <!-- Item 1 -->
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <h4>Our Office</h4>
+                                    <p>#20, Suprabhat Nagar, Thigalarapalya, Peenya Industrial Area, Bangalore - 560058</p>
+                                </div>
+                            </div>
+
+                            <!-- Item 2 -->
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <h4>Phone Numbers</h4>
+                                    <p>+91 8884676895<br>+91 9019327682</p>
+                                </div>
+                            </div>
+
+                            <!-- Item 3 -->
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <h4>Email Address</h4>
+                                    <p>sales@stda.in</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Map Mockup -->
+                        <div class="map-container glass-card">
+                            <div class="map-radar"></div>
+                            <div class="map-pin"></div>
+                            <span class="map-label">Peenya Industrial Area, Bangalore</span>
+                        </div>
+                    </div>
+
+                    <!-- Right: Contact Form -->
+                    <div class="contact-form-container glass-card">
+                        <h3>Send a Message</h3>
+                        <form id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label for="formName">Full Name</label>
+                                <input type="text" id="formName" name="name" placeholder="John Doe" required>
+                                <span class="error-msg" id="nameError">Name is required</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="formEmail">Email Address</label>
+                                <input type="email" id="formEmail" name="email" placeholder="john@example.com" required>
+                                <span class="error-msg" id="emailError">Please enter a valid email</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="formPhone">Phone Number (Optional)</label>
+                                <input type="tel" id="formPhone" name="phone" placeholder="+91 98765 43210">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="formMessage">Your Message</label>
+                                <textarea id="formMessage" name="message" rows="5" placeholder="Describe your automation requirements in detail..." required></textarea>
+                                <span class="error-msg" id="messageError">Message cannot be empty</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-glow form-submit-btn">
+                                Send Message
+                                <span class="btn-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                                </span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo-container">
+                    <span class="logo-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                    </span>
+                    <span class="logo-text">STDA <span class="accent-text">AUTOMATION</span></span>
+                </a>
+                <p class="footer-tagline">Providing state-of-the-art Instrumentation and Control Solutions to the global automation industry.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-industries">
+                <h4>Industries Served</h4>
+                <ul>
+                    <li>Pharmaceutical & Food</li>
+                    <li>Hospitals & Medical</li>
+                    <li>Automobile & Assembly</li>
+                    <li>Chemical & Liquids</li>
+                    <li>Textile Mills</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Senso Tech Design and Automation (STDA). All rights reserved.</p>
+                <p>Designed with Glassmorphic Premium UI/UX.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lenis Smooth Scroll CDN -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
