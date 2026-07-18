@@ -1,0 +1,152 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/inter/800.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* STDA — Sensotech Design and Automation design system
+ * Industrial premium corporate tech B2B aesthetic. Corporate blue and sky blue accents.
+ * Inter for display, JetBrains Mono for technical labels.
+ */
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+:root {
+  --radius: 0rem;
+  /* Slate-tinted off-white tech canvas */
+  --background: oklch(0.985 0.003 245);
+  --foreground: oklch(0.18 0.01 245);
+  --surface: oklch(0.965 0.005 245);
+
+  --card: oklch(1 0 0);
+  --card-foreground: var(--foreground);
+  --popover: var(--card);
+  --popover-foreground: var(--foreground);
+
+  /* Corporate blue — engineering primary */
+  --primary: oklch(0.48 0.16 248);
+  --primary-foreground: oklch(0.99 0 0);
+
+  /* Slate gray */
+  --secondary: oklch(0.93 0.005 245);
+  --secondary-foreground: var(--foreground);
+
+  --muted: oklch(0.55 0.01 245);
+  --muted-foreground: oklch(0.45 0.01 245);
+
+  /* Sky blue — accent highlight */
+  --accent: oklch(0.68 0.18 232);
+  --accent-foreground: oklch(0.99 0 0);
+
+  --destructive: oklch(0.40 0.18 25);
+  --destructive-foreground: oklch(0.99 0 0);
+
+  --border: oklch(0.18 0.01 245 / 0.12);
+  --border-strong: oklch(0.18 0.01 245 / 0.24);
+  --input: var(--border);
+  --ring: var(--primary);
+}
+
+.dark {
+  --background: oklch(0.12 0.01 245);
+  --foreground: oklch(0.97 0.005 245);
+  --surface: oklch(0.16 0.01 245);
+  --card: oklch(0.16 0.01 245);
+  --card-foreground: var(--foreground);
+  --popover: var(--card);
+  --popover-foreground: var(--foreground);
+  
+  --primary: oklch(0.58 0.18 248);
+  --primary-foreground: oklch(0.99 0 0);
+  
+  --secondary: oklch(0.20 0.01 245);
+  --secondary-foreground: var(--foreground);
+  
+  --muted: oklch(0.65 0.01 245);
+  --muted-foreground: oklch(0.70 0.01 245);
+  
+  --accent: oklch(0.70 0.18 232);
+  --accent-foreground: oklch(0.12 0.005 240);
+  
+  --destructive: oklch(0.50 0.18 25);
+  --destructive-foreground: oklch(0.99 0 0);
+  
+  --border: oklch(1 0 0 / 0.12);
+  --border-strong: oklch(1 0 0 / 0.24);
+  --input: var(--border);
+  --ring: var(--primary);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+}
+
+@keyframes stda-scanline {
+  0% { transform: translateY(-10%); }
+  100% { transform: translateY(1100%); }
+}
+@keyframes stda-reveal {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.stda-scanline {
+  animation: stda-scanline 5s linear infinite;
+}
+.stda-reveal {
+  animation: stda-reveal 0.8s cubic-bezier(0.19, 1, 0.22, 1) both;
+}

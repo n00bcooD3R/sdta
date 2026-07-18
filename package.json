@@ -1,8 +1,0 @@
-{
-  "name": "stda-redesign",
-  "version": "1.0.0",
-  "description": "STDA Premium Redesign",
-  "scripts": {
-    "dev": "npx http-server -p 8085"
-  }
-}
